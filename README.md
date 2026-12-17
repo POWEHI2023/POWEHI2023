@@ -1,0 +1,4 @@
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/en-mobile.svg">
+  <img src="./assets/en.svg" width="100%" alt="Austrini · AI systems. “The starry heavens above and the moral law within.” — Immanuel Kant. I optimize speculative decoding across drafting and verification algorithms, inference kernel implementations, KV cache transfers and reuse, and computation graph scheduling. For recommenders on Ascend NPUs, I shard embeddings across devices and tier them between host DDR and HBM. H2D moves rows from host DDR to local HBM. H2RD sends them to a peer NPU’s HBM. With D2D, the two NPUs exchange rows in both directions between their HBM buffers. My experience with key–value stores is mainly in indexing. In agentic RAG systems, I tune retrieval and reranking so models can find and use the evidence they need to solve problems.">
+</picture>
